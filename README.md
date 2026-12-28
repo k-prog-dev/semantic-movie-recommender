@@ -4,6 +4,8 @@ A content-based movie recommendation system that helps users discover movies bas
 
 Users can describe the kind of movie they're looking for in natural language, select a genre, and choose one or more narrative themes (such as suspenseful, uplifting, dark, or thought-provoking). The system combines semantic similarity with theme-based ranking to generate personalized movie recommendations.
 
+<img width="1459" height="704" alt="Screenshot 2026-12-27 at 11 26 14 PM" src="https://github.com/user-attachments/assets/6b129967-9bd4-4417-a9df-948591f8f999" />
+
 ## Project Overview
 
 Traditional movie recommendation systems often rely on genre classifications, ratings, or viewing history. However, these approaches may not capture the specific atmosphere, emotional tone, or narrative qualities someone is looking for.

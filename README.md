@@ -73,6 +73,22 @@ The movie overviews are particularly important because they provide the textual 
 
 ### 2. Create and activate a virtual environment
 
+```bash
+python -m venv .venv
+```
+
+On macOS/Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+On Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
 ### 3. Install dependencies
 
 ```bash
